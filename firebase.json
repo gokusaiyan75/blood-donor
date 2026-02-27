@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "blood donor",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
